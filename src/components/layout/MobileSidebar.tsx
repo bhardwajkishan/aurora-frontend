@@ -16,6 +16,7 @@ export default function MobileSidebar({ open, onClose }: Props) {
   return (
     <div className="fixed top-0 left-0 w-[240px] h-full bg-white shadow-xl p-4 z-50">
 
+      {/* Header */}
       <div className="flex justify-between items-center mb-6">
         <h2 className="text-green-700 font-semibold">Aurora</h2>
         <button onClick={onClose}>
@@ -23,6 +24,7 @@ export default function MobileSidebar({ open, onClose }: Props) {
         </button>
       </div>
 
+      {/* Menu */}
       <ul className="space-y-3 text-sm">
 
         <li
@@ -34,35 +36,11 @@ export default function MobileSidebar({ open, onClose }: Props) {
         </li>
 
         <li
-          onClick={() => { navigate("/tasks"); onClose(); }}
-          className={`p-2 rounded-lg cursor-pointer
-          ${location.pathname === "/tasks" ? "bg-green-600 text-white" : "hover:bg-gray-200"}`}
-        >
-          Tasks
-        </li>
-
-        <li
           onClick={() => { navigate("/calendar"); onClose(); }}
           className={`p-2 rounded-lg cursor-pointer
           ${location.pathname === "/calendar" ? "bg-green-600 text-white" : "hover:bg-gray-200"}`}
         >
           Calendar
-        </li>
-
-        <li
-          onClick={() => { navigate("/analytics"); onClose(); }}
-          className={`p-2 rounded-lg cursor-pointer
-          ${location.pathname === "/analytics" ? "bg-green-600 text-white" : "hover:bg-gray-200"}`}
-        >
-          Analytics
-        </li>
-
-        <li
-          onClick={() => { navigate("/team"); onClose(); }}
-          className={`p-2 rounded-lg cursor-pointer
-          ${location.pathname === "/team" ? "bg-green-600 text-white" : "hover:bg-gray-200"}`}
-        >
-          Team
         </li>
 
       </ul>
